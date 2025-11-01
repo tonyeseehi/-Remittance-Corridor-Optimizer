@@ -40,7 +40,6 @@
     last-updated: uint
   }
 )
-
 ;; Transfer Records
 (define-map transfers
   uint ;; transfer-id
