@@ -263,7 +263,6 @@
     (ok true)
   )
 )
-
 ;; Execute a remittance transfer through direct route
 (define-public (execute-transfer
   (from-currency (string-ascii 10))
