@@ -352,7 +352,6 @@
     (ok true)
   )
 )
-
 ;; Toggle pool active status
 (define-public (toggle-pool-status
   (from-currency (string-ascii 10))
