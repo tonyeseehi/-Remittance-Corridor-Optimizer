@@ -216,7 +216,6 @@
     (ok true)
   )
 )
-
 ;; Add liquidity to existing pool
 (define-public (add-liquidity 
   (from-currency (string-ascii 10))
