@@ -123,7 +123,6 @@
     )
   )
 )
-
 ;; Private helper for route estimation
 (define-private (estimate-hop-cost 
   (currency (string-ascii 10))
