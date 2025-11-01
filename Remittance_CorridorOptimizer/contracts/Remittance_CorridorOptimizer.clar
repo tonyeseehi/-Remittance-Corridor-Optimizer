@@ -164,7 +164,6 @@
 )
 
 ;; Public functions
-
 ;; Create a new liquidity pool
 (define-public (create-pool 
   (from-currency (string-ascii 10))
