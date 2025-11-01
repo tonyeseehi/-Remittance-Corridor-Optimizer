@@ -153,7 +153,6 @@
     state
   )
 )
-
 ;; Helper function to get list tail
 (define-private (list-tail (items (list 5 (string-ascii 10))))
   (let ((len-items (len items)))
