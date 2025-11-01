@@ -56,7 +56,6 @@
     timestamp: uint
   }
 )
-
 ;; User Balances (for multi-currency support)
 (define-map user-balances
   {
